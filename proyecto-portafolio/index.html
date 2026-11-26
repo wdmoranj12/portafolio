@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portafolio profesional de Walter Moran Josing - Ingeniero en Infraestructura y Cloud. Servidores, redes, ciberseguridad y soluciones cloud.">
+  <title>Inicio | Walter Moran - Ingeniero en Infraestructura y Cloud</title>
+  
+  <!-- Hojas de estilo oficiales: primero la global y luego la específica de páginas -->
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/pages.css">
+</head>
+<body>
+
+  <!-- =========================================================================
+       1. ENCABEZADO Y BARRA DE NAVEGACIÓN COMPARTIDA
+       ========================================================================= -->
+  <header class="site-header">
+    <nav class="navbar container">
+      <!-- Marca personal -->
+      <a href="index.html" class="logo">
+        <span>WalterMoran</span><span class="logo-accent">.ti</span>
+      </a>
+
+      <!-- Botón para pantallas móviles (menú hamburguesa) -->
+      <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menú de navegación" aria-expanded="false">
+        ☰
+      </button>
+
+      <!-- Lista de enlaces de navegación -->
+      <ul class="nav-menu" id="nav-menu">
+        <li class="nav-item"><a href="index.html" class="nav-link">Inicio</a></li>
+        <li class="nav-item"><a href="about.html" class="nav-link">Sobre mí</a></li>
+        <li class="nav-item"><a href="skills.html" class="nav-link">Habilidades</a></li>
+        <li class="nav-item"><a href="projects.html" class="nav-link">Proyectos</a></li>
+        <li class="nav-item"><a href="contact.html" class="nav-link">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- =========================================================================
+       2. CONTENIDO PRINCIPAL: INICIO
+       ========================================================================= -->
+  <main class="container">
+    
+    <!-- Sección Hero: Presentación y llamado a la acción -->
+    <section class="hero">
+      <div class="hero-grid">
+        
+        <!-- Columna de texto -->
+        <div class="hero-text">
+          <p class="hero-greeting">👋 ¡Hola! Bienvenidos a mi portafolio profesional</p>
+          <h1 class="hero-title">
+            Soy <span class="logo-accent">Walter Moran Josing</span>,<br>
+            <span class="hero-role">Ingeniero en Infraestructura y Cloud</span>
+          </h1>
+          <p class="hero-description">
+            Ingeniero en Ciencias de la Computación (UEES) con más de 20 años de experiencia en administración de servidores físicos y virtuales (VMware, Windows Server, Linux), redes LAN/WAN, ciberseguridad (Sophos, XDR) y gestión de operaciones TI en entornos empresariales y bancarios. Certificado en Azure, OCI, AWS y Ethical Hacking.
+          </p>
+          <div class="hero-actions">
+            <a href="projects.html" class="btn btn-primary">Ver proyectos</a>
+            <a href="assets/docs/WALTERMORAN_CV.pdf" download="WALTERMORAN_CV.pdf" class="btn btn-outline">Descargar CV (PDF)</a>
+            <a href="contact.html" class="btn btn-outline">Contáctame</a>
+          </div>
+        </div>
+
+        <!-- Columna con foto o avatar -->
+        <div class="hero-avatar-wrapper">
+          <img src="assets/img/walter-moran.jpg" alt="Foto de perfil de Walter Moran Josing" class="hero-avatar">
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Sección Resumen: 3 Pilares y Fortalezas Clave de Infraestructura TI -->
+    <section class="section">
+      <div class="section-header">
+        <span class="section-tag">Pilares Profesionales</span>
+        <h2 class="section-title">Especialidades & Experiencia Comprobada</h2>
+        <p class="section-description">
+          Más de dos décadas garantizando la alta disponibilidad, seguridad y resiliencia de infraestructuras críticas en telecomunicaciones, banca y salud.
+        </p>
+      </div>
+
+      <div class="highlights-grid">
+        <!-- Tarjeta 1: Servidores y Virtualización -->
+        <article class="highlight-card">
+          <span class="highlight-icon">🖥️</span>
+          <h3 class="highlight-title">Servidores & Virtualización</h3>
+          <p class="highlight-text">
+            Administración avanzada de VMware vSphere, servidores físicos y entornos Linux/Windows Server. Gestión de Active Directory, DNS, DHCP, IIS y políticas de respaldo.
+          </p>
+        </article>
+
+        <!-- Tarjeta 2: Ciberseguridad & Redes -->
+        <article class="highlight-card">
+          <span class="highlight-icon">🛡️</span>
+          <h3 class="highlight-title">Ciberseguridad & Redes</h3>
+          <p class="highlight-text">
+            Gestión de Firewalls Sophos, reglas de acceso, túneles VPN, consolas XDR y Symantec. Formación certificada en Ethical Hacking (Cisco) y seguridad perimetral.
+          </p>
+        </article>
+
+        <!-- Tarjeta 3: Cloud & Continuidad Operativa -->
+        <article class="highlight-card">
+          <span class="highlight-icon">☁️</span>
+          <h3 class="highlight-title">Cloud & Gestión TI</h3>
+          <p class="highlight-text">
+            Certificaciones en Microsoft Azure (AZ-104, AZ-900), Oracle Cloud Infrastructure (OCI AI & Data Foundations), AWS Cloud y buenas prácticas ITIL 3.0.
+          </p>
+        </article>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- =========================================================================
+       3. PIE DE PÁGINA COMPARTIDO
+       ========================================================================= -->
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <div class="footer-info">
+        <p>&copy; <span id="current-year"></span> Walter Moran. Todos los derechos reservados. | Guayaquil, Ecuador</p>
+      </div>
+      <div class="footer-socials">
+        <a href="mailto:waltermoran@hotmail.com" class="footer-link">waltermoran@hotmail.com</a>
+        <a href="https://wa.me/593993014617" target="_blank" rel="noopener noreferrer" class="footer-link">WhatsApp</a>
+        <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="footer-link">LinkedIn</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Script global para menú móvil, enlace activo y año dinámico -->
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Ponte en contacto con Walter Moran Josing - Ingeniero en Infraestructura y Cloud. WhatsApp directo, correo y formulario.">
+  <title>Contacto | Walter Moran - Infraestructura TI</title>
+  
+  <!-- Hojas de estilo oficiales: primero la global y luego la específica de páginas -->
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/pages.css">
+</head>
+<body>
+
+  <!-- =========================================================================
+       1. ENCABEZADO Y BARRA DE NAVEGACIÓN COMPARTIDA
+       ========================================================================= -->
+  <header class="site-header">
+    <nav class="navbar container">
+      <!-- Marca personal -->
+      <a href="index.html" class="logo">
+        <span>WalterMoran</span><span class="logo-accent">.ti</span>
+      </a>
+
+      <!-- Botón para pantallas móviles (menú hamburguesa) -->
+      <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menú de navegación" aria-expanded="false">
+        ☰
+      </button>
+
+      <!-- Lista de enlaces de navegación -->
+      <ul class="nav-menu" id="nav-menu">
+        <li class="nav-item"><a href="index.html" class="nav-link">Inicio</a></li>
+        <li class="nav-item"><a href="about.html" class="nav-link">Sobre mí</a></li>
+        <li class="nav-item"><a href="skills.html" class="nav-link">Habilidades</a></li>
+        <li class="nav-item"><a href="projects.html" class="nav-link">Proyectos</a></li>
+        <li class="nav-item"><a href="contact.html" class="nav-link">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- =========================================================================
+       2. CONTENIDO PRINCIPAL: CONTACTO
+       ========================================================================= -->
+  <main class="container section">
+    
+    <div class="section-header">
+      <span class="section-tag">Canales de Comunicación</span>
+      <h1 class="section-title">Contáctame</h1>
+      <p class="section-description">
+        ¿Requieres consultoría, soporte especializado o integrar a un Ingeniero de Infraestructura y Cloud senior a tu equipo? Comunícate por cualquiera de mis canales oficiales.
+      </p>
+    </div>
+
+    <!-- Cuadrícula: Canales Directos (izquierda) y Formulario (derecha) -->
+    <div class="contact-grid">
+      
+      <!-- Columna Izquierda: Canales Directos de Comunicación -->
+      <section class="contact-channels">
+        
+        <!-- Canal 1: WhatsApp Directo -->
+        <article class="channel-card">
+          <div class="channel-header">
+            <div class="channel-icon">💬</div>
+            <div>
+              <h2 class="channel-title">WhatsApp Directo</h2>
+              <p class="channel-detail">(+593) 99 3014617 — Guayaquil, Ecuador</p>
+            </div>
+          </div>
+          <div class="channel-actions">
+            <a href="https://wa.me/593993014617?text=Hola%20Ing.%20Walter%20Moran,%20revis%C3%A9%20tu%20portafolio%20de%20infraestructura%20y%20me%20gustar%C3%ADa%20conversar%20contigo." 
+               target="_blank" 
+               rel="noopener noreferrer" 
+               class="btn btn-outline">
+              Abrir WhatsApp
+            </a>
+          </div>
+        </article>
+
+        <!-- Canal 2: Correo Electrónico Oficial -->
+        <article class="channel-card">
+          <div class="channel-header">
+            <div class="channel-icon">✉️</div>
+            <div>
+              <h2 class="channel-title">Correo Electrónico</h2>
+              <p class="channel-detail">waltermoran@hotmail.com</p>
+            </div>
+          </div>
+          <div class="channel-actions">
+            <a href="mailto:waltermoran@hotmail.com" class="btn btn-outline">
+              Escribir Correo
+            </a>
+            <!-- Botón interactivo para copiar correo al portapapeles con JavaScript -->
+            <button id="copy-email-btn" data-email="waltermoran@hotmail.com" class="btn btn-outline">
+              Copiar Correo
+            </button>
+          </div>
+        </article>
+
+        <!-- Canal 3: Ubicación y Formación -->
+        <article class="channel-card">
+          <div class="channel-header">
+            <div class="channel-icon">📍</div>
+            <div>
+              <h2 class="channel-title">Ubicación & Alma Máter</h2>
+              <p class="channel-detail">Guayaquil, Ecuador | Universidad UEES</p>
+            </div>
+          </div>
+          <div class="channel-actions">
+            <a href="assets/docs/WALTERMORAN_CV.pdf" download="WALTERMORAN_CV.pdf" class="btn btn-outline">
+              Descargar CV Completo
+            </a>
+          </div>
+        </article>
+
+      </section>
+
+      <!-- Columna Derecha: Formulario de Mensaje -->
+      <section class="contact-form-card">
+        <h2 class="about-card-title">📝 Enviar Mensaje Directo</h2>
+        
+        <form id="contact-form" class="contact-form" novalidate>
+          
+          <!-- Campo: Nombre -->
+          <div class="form-group">
+            <label for="name" class="form-label">Nombre completo:</label>
+            <input type="text" id="name" name="name" class="form-input" placeholder="Ej. Carlos Mendoza" required>
+          </div>
+
+          <!-- Campo: Correo Electrónico -->
+          <div class="form-group">
+            <label for="email" class="form-label">Correo electrónico:</label>
+            <input type="email" id="email" name="email" class="form-input" placeholder="carlos@empresa.com" required>
+          </div>
+
+          <!-- Campo: Asunto -->
+          <div class="form-group">
+            <label for="subject" class="form-label">Asunto:</label>
+            <input type="text" id="subject" name="subject" class="form-input" placeholder="Ej. Oportunidad laboral / Consultoría de infraestructura" required>
+          </div>
+
+          <!-- Campo: Mensaje -->
+          <div class="form-group">
+            <label for="message" class="form-label">Mensaje:</label>
+            <textarea id="message" name="message" class="form-textarea" placeholder="Describe brevemente tus requerimientos o el alcance del proyecto..." required></textarea>
+          </div>
+
+          <!-- Contenedor para mensajes de retroalimentación (éxito o error) -->
+          <div id="form-feedback" role="alert"></div>
+
+          <!-- Botones de Acción -->
+          <div class="form-buttons">
+            <button type="submit" class="btn btn-primary">
+              ✉️ Enviar por Correo
+            </button>
+            <button type="button" id="send-whatsapp-btn" class="btn btn-whatsapp">
+              💬 Enviar por WhatsApp
+            </button>
+          </div>
+
+        </form>
+      </section>
+
+    </div>
+
+  </main>
+
+  <!-- =========================================================================
+       3. PIE DE PÁGINA COMPARTIDO
+       ========================================================================= -->
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <div class="footer-info">
+        <p>&copy; <span id="current-year"></span> Walter Moran. Todos los derechos reservados. | Guayaquil, Ecuador</p>
+      </div>
+      <div class="footer-socials">
+        <a href="mailto:waltermoran@hotmail.com" class="footer-link">waltermoran@hotmail.com</a>
+        <a href="https://wa.me/593993014617" target="_blank" rel="noopener noreferrer" class="footer-link">WhatsApp</a>
+        <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="footer-link">LinkedIn</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts de la aplicación: main.js global y contact.js exclusivo -->
+  <script src="js/main.js"></script>
+  <script src="js/contact.js"></script>
+</body>
+</html>
